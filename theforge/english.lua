@@ -1,4 +1,4 @@
-{
+return {
     ["Accent Color"] = "Accent Color",
     ["Anti AFK"] = "Anti AFK",
     ["Auto Accept Invite"] = "Auto Accept Invite",
