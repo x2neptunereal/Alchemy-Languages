@@ -1,4 +1,4 @@
-{
+return {
     ["Accent Color"] = "สีเน้น",
     ["Anti AFK"] = "ป้องกัน AFK",
     ["Auto Accept Invite"] = "ออโต้รับ",
